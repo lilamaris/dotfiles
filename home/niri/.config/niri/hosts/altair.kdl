@@ -1,7 +1,7 @@
 output "DP-1" {
     mode "2560x1440@60.001"
     scale 1
-    transform "270"
+    transform "90"  // 왼쪽: 반시계방향 90° (물리적 방향 반대)
     position x=0 y=0
 }
 
