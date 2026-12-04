@@ -1,0 +1,12 @@
+window-rule {
+  match app-id=r#"^(Alacritty|kitty)$"#
+  background-effect {
+    blur true
+  }
+}
+
+blur {
+  passes 2
+  offset 3.0
+  noise 0.02
+}

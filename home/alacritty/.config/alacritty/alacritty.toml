@@ -8,7 +8,12 @@ program = "/usr/bin/zsh"
 dynamic_padding = true
 padding = { x = 30, y = 20 }
 decorations = "Transparent"
-opacity = 0.6
+opacity = 0.8
 
 [mouse]
 hide_when_typing = true
+
+[[keyboard.bindings]]
+key = "Return"
+mods = "Shift"
+chars = "\u001B\r"

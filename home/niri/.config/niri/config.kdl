@@ -10,6 +10,9 @@ spawn-at-startup "noctalia"
 // https://niri-wm.github.io/niri/Configuration:-Input
 input {
     keyboard {
+        repeat-delay 200
+        repeat-rate 50
+
         xkb {
             // You can set rules, model, layout, variant and options.
             // For more information, see xkeyboard-config(7).
@@ -72,6 +75,7 @@ input {
 }
 
 include "monitors.kdl"
+include "window-rules.kdl"
 
 // Settings that influence how windows are positioned and sized.
 // Find more information on the wiki:
@@ -110,7 +114,7 @@ layout {
     }
 
     struts {
-        top 34
+        top 32
     }
 }
 
