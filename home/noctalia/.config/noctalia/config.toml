@@ -3,16 +3,12 @@ order = [ "top-frame", "default", "bottom-frame", "left-frame", "right-frame" ]
 
     [bar.bottom-frame]
     center = []
-    enabled = true
     end = []
     margin_ends = 0
     position = "bottom"
     radius = 0
     start = []
     thickness = 12
-
-        [bar.bottom-frame.dead_zone.actions]
-        right = "none"
 
     [bar.default]
     center = [ "clock", "media" ]
@@ -28,7 +24,7 @@ order = [ "top-frame", "default", "bottom-frame", "left-frame", "right-frame" ]
         "battery",
         "session"
     ]
-    margin_ends = "25%"
+    margin_ends = 610
     reserve_space = false
     start = [ "launcher", "wallpaper", "workspaces", "cpu" ]
 
@@ -70,7 +66,6 @@ order = [ "top-frame", "default", "bottom-frame", "left-frame", "right-frame" ]
 
     [bar.top-frame]
     center = []
-    enabled = true
     end = []
     margin_ends = 0
     radius = 0
@@ -82,21 +77,6 @@ order = [ "top-frame", "default", "bottom-frame", "left-frame", "right-frame" ]
 
 [control_center]
 sidebar_section = "none"
-
-[dock]
-cross_axis_padding = 4
-enabled = true
-inactive_opacity = 0.9999999776482582
-item_spacing = 0
-magnification_scale = 1.3000000044703484
-margin_edge = 8
-shadow = false
-
-    [dock.monitor.DP-1]
-    enabled = false
-
-    [dock.monitor.DP-2]
-    enabled = false
 
 [lockscreen_widgets]
 enabled = false
@@ -212,7 +192,7 @@ polkit_agent = true
     [shell.panel]
     border_width = 0.0
     control_center_placement = "floating"
-    control_center_position = "top_left"
+    control_center_position = "top_right"
     launcher_placement = "floating"
     launcher_position = "center"
 
@@ -221,38 +201,40 @@ polkit_agent = true
     size = 12
 
 [theme]
-builtin = "Gruvbox"
-community_palette = "Creamy Forest"
+builtin = "Noctalia"
+community_palette = "Hexa34C"
 mode = "dark"
 source = "community"
-wallpaper_scheme = "m3-content"
+wallpaper_scheme = "soft"
 
     [theme.templates]
     builtin_ids = [ "alacritty", "btop", "luciole", "niri" ]
 
 [wallpaper]
-transition = [ "crt", "diamond", "disc", "fade", "golden", "honeycomb", "melt", "pixel", "stripes", "vortex", "wipe", "zoom" ]
+fill_mode = "fit"
+transition = [ "disc", "fade", "golden", "honeycomb", "pixel" ]
+transition_duration = 800
 
     [wallpaper.default]
-    path = "/home/lilamaris/Pictures/wallpapers/sunset.jpg"
+    path = "/home/lilamaris/Pictures/wallpapers/wallpaper.png"
 
     [wallpaper.last]
-    path = "/home/lilamaris/Pictures/wallpapers/sunset.jpg"
+    path = "/home/lilamaris/Pictures/wallpapers/wallpaper.png"
 
     [wallpaper.monitors.DP-1]
-    path = "/home/lilamaris/Pictures/wallpapers/sunset.jpg"
+    path = "/home/lilamaris/Pictures/wallpapers/wallpaper.png"
 
     [wallpaper.monitors.DP-2]
-    path = "/home/lilamaris/Pictures/wallpapers/sunset.jpg"
+    path = "/home/lilamaris/Pictures/wallpapers/wallpaper.png"
 
     [wallpaper.monitors.DP-3]
-    path = "/home/lilamaris/Pictures/wallpapers/sunset.jpg"
+    path = "/home/lilamaris/Pictures/wallpapers/wallpaper.png"
 
     [[wallpaper.favorite]]
-    builtin_palette = "Noctalia"
-    palette_source = "builtin"
+    palette_source = "wallpaper"
     path = "/home/lilamaris/Pictures/wallpapers/sunset.jpg"
     theme_mode = "dark"
+    wallpaper_scheme = "m3-content"
 
 [widget.brightness]
 show_when_unavailable = true
