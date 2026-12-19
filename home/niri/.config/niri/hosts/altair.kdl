@@ -1,20 +1,13 @@
-output "DP-1" {
+output "HDMI-A-1" {
     mode "2560x1440@60.001"
     scale 1
-    transform "90"
-    position x=0 y=-560
-}
-
-output "DP-3" {
-    mode "2560x1440@119.998"
-    scale 1
     transform "normal"
-    position x=1440 y=0
+    position x=0 y=0
 }
 
 output "DP-2" {
     mode "3840x2160@59.982"
     scale 1.5
-    transform "270"
-    position x=4000 y=-560
+    transform "normal"
+    position x=2560 y=0
 }

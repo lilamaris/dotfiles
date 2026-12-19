@@ -13,6 +13,8 @@ opacity = 0.8
 [mouse]
 hide_when_typing = true
 
+# Send Esc + Enter so terminal apps such as Claude Code can insert a newline with Shift+Enter.
+# Remove this entire binding to restore Alacritty's default Shift+Enter behavior.
 [[keyboard.bindings]]
 key = "Return"
 mods = "Shift"
