@@ -202,7 +202,7 @@ polkit_agent = true
 
 [theme]
 builtin = "Noctalia"
-community_palette = "Hexa34C"
+community_palette = "shien darker"
 mode = "dark"
 source = "community"
 wallpaper_scheme = "soft"
